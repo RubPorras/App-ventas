@@ -1,0 +1,130 @@
+# ============================================
+# .NET / Visual Studio / Rider / VS Code
+# ============================================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+x64/
+x86/
+artifacts/
+publish/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*~
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+.nuget/
+
+# Test results y cobertura (coverlet / xUnit)
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResults/
+coverage/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+*.trx
+.coverage-report/
+
+# EF Core: bundles de migración generados
+efbundle
+efbundle.exe
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Archivos de publicación locales
+*.pubxml.user
+*.publishproj
+
+# ============================================
+# Secretos y configuración local (NUNCA subir)
+# ============================================
+.env
+.env.*
+!.env.example
+appsettings.Development.local.json
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.key
+*.pem
+!**/*.example.pem
+
+# ============================================
+# Frontend (React / Vite / Node)
+# ============================================
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+.eslintcache
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+frontend/coverage/
+
+# ============================================
+# Docker y datos locales de contenedores
+# ============================================
+docker-compose.override.yml
+.docker/
+data/
+pgdata/
+redis-data/
+rabbitmq-data/
+seq-data/
+grafana-data/
+prometheus-data/
+
+# ============================================
+# Pruebas de carga (k6): salidas locales
+# ============================================
+k6-results/
+*.k6.json
+summary.json
+
+# ============================================
+# Sistema operativo
+# ============================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================
+# Varios
+# ============================================
+*.log
+*.tmp
+*.bak
+*.orig
